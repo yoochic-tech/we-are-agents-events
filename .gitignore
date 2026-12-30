@@ -5,3 +5,13 @@ node_modules/
 *.jsonl
 *.tgz
 coverage/
+agents.json
+agents.local.json
+.we-are-agents/
+secrets.json
+credentials.json
+*api-key*.json
+*api-keys*.txt
+*api-key.txt
+*api_key*.json
+*api_key*.txt
